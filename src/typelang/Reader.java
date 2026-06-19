@@ -12,6 +12,7 @@ import typelang.parser.TypeLangLexer;
 import typelang.parser.TypeLangParser;
 import typelang.AST.*;
 
+@SuppressWarnings("deprecation")
 public class Reader {
 
     public Program read() throws IOException {
